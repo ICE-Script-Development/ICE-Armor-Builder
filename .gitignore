@@ -1,0 +1,6 @@
+# Il programma si pubblica solo come allegato in Releases, mai tra i file
+*.exe
+*.zip
+# Dati di gioco: contengono seriali
+*.csv
+ICE Armor Builder - Dati/
